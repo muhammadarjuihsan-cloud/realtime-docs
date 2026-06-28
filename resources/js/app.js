@@ -1,4 +1,5 @@
 import './bootstrap';
+import './ckeditor';
 
 import Alpine from 'alpinejs';
 
